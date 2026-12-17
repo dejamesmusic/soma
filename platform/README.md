@@ -2,7 +2,8 @@
 
 logOS is a terminal, and the terminal is a language: every page, link and address resolves to one command, and every
 command starts with `/`. the same language serves a person typing, a program calling and an agent acting. the full
-reference: [`LANGUAGE.md`](LANGUAGE.md); every command: `/help`.
+reference for this snapshot is [`LANGUAGE.md`](LANGUAGE.md). the [live command catalogue](https://logossoma.com/api/help.md)
+documents current terminal commands, including workspace setup and training.
 
 | | |
 |---|---|

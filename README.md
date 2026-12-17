@@ -1,14 +1,15 @@
 # soma
 
-soma is a continual learning architecture. it uses a bank of exponentially decaying context traces to provide a
-spectral basis for learning over time, alongside an attention network whose weights keep updating as it reads.
+soma is a continual learning architecture. its current runtime, somatic core, combines a fixed-capacity
+multiscale count store, a finite copy ring, and a causal attention learner whose weights can keep updating as it reads.
 
-this repository is everything [logOS](https://logossoma.com) makes public, in one place: every runtime version, the
-lab notebook, the paper, and the language logOS speaks. the weights live on logOS.
+this repository archives the runtime source, research notebook, paper and logOS language. the historical
+somatic core mirror ends at 1.6.1. the live registry publishes current signed bundles, including their locked
+source and release notes. [runtime releases](https://logossoma.com/api/runtimes)
 
 | | |
 |---|---|
-| [`runtimes/`](runtimes) | every published version, from v8 to somatic core 1.6.1. each release is a tag |
+| [`runtimes/`](runtimes) | historical runtime source, from v8 to somatic core 1.6.1. mirrored versions have tags |
 | [`LINEAGE.md`](LINEAGE.md) | what each version tested, what survived, and where the evidence is |
 | [`notebook/`](notebook) | the developments notebook, as published, with the evidence records |
 | [`paper/`](paper) | time is all you need: the original manuscript |
@@ -17,7 +18,7 @@ lab notebook, the paper, and the language logOS speaks. the weights live on logO
 
 ## check it
 
-every runtime release logOS serves is here, unpacked, at its own tag, with logOS's record of it beside the source.
+each mirrored release is unpacked at its tag, with its logOS record beside the source.
 
 ```
 python3 tools/verify.py somatic-core-1.6.1
@@ -29,9 +30,13 @@ logOS serves today unpacks to exactly the tag's files. nothing is taken on this 
 
 ## the current runtime
 
-somatic core: bounded context–successor counts at six decaying timescales plus an all-time rung, a 65,536-token copy
-ring, and a causal attention learner over a 1,024-token window that the store feeds in every block. with learning on,
-its weights keep updating. specification: [`runtimes/somatic_core/SPEC.md`](runtimes/somatic_core/SPEC.md).
+use the [current implementation guide](https://logossoma.com/api/specs.md) and the
+[historical 1.6.1 specification](runtimes/somatic_core/SPEC.md) for their respective releases.
+
+converted instruct models can work in a linked project folder. the current terminal supports
+`/train --workspace . 3x` to generate and train on examples from the active agent environment.
+[command reference](https://logossoma.com/api/help.md) ·
+[conversion and search results](https://logossoma.com/developments/we-are-what-we-remember)
 
 run it in [soma](https://logossoma.com/download) on mac or windows, or on a gpu rented through your own runpod account
 from [logOS](https://logossoma.com).

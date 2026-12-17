@@ -1,8 +1,7 @@
 # lineage
 
-every architecture soma has published, in order: what it was, when, and where its evidence is. versions are tags in
-this repository; results are entries in the [notebook](notebook). each runtime's own words are quoted from its
-published record.
+the archived soma architectures, with their releases and evidence. mirrored versions are tagged in this repository.
+see the [notebook](notebook) for archived results and the [live registry](https://logossoma.com/api/runtimes) for later releases.
 
 ## the hypothesis
 
@@ -24,9 +23,9 @@ tool use. ([time is all you need](notebook/time-is-all-you-need.md), [where the 
 | rma v1 | 2026-10 | `rma-v1-1.6.3` to `rma-v1-1.8.1` | "residual metabolic aperture": an 8k-token alphabet read through exact phi-spaced traces and nested cumulative apertures; bounded state, fixed matrix energy, no optimizer moments. |
 | somatic core | 2026-11 | `somatic-core-1.0.0` to `somatic-core-1.6.1` | "bounded evidence across timescales, read by an attention learner": context–successor counts at six decaying timescales plus an all-time rung, a 65,536-token copy ring, a causal attention learner over 1,024 tokens fed by the store in every block. 1.5 adds search and sandboxed python as skills; 1.6 adds lanes (many conversations on one model at once). |
 
-v8, v10 and v12 were published on github; from v12.3 on, releases are published by logOS, and this repository holds
-each one exactly as logOS serves it (`tools/verify.py`). v12.3, v14 and rma v1 are posthumous: kept and downloadable, no
-longer developed.
+v8, v10 and v12 were published on github. logOS publishes releases from v12.3 onward, and this repository
+mirrors the tagged releases through somatic core 1.6.1. `tools/verify.py` checks mirrored releases.
+v12.3, v14 and rma v1 are available as historical releases.
 
 ## the notebook
 
@@ -63,5 +62,5 @@ the notebook here is a copy; logOS keeps every version of every entry at its own
 ## how this repository was assembled
 
 on 2026-11-26, from the public `soma`, `soma_v10` and `soma_v12` repositories (their commits replayed with their own
-messages and dates) and every runtime release logOS publishes, each checked against its published sha256 before it
+messages and dates) and the runtime releases then mirrored, each checked against its published sha256 before it
 was unpacked. a commit's author date is the release date; its commit date is when it was added here.

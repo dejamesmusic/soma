@@ -1,5 +1,7 @@
 # The logOS language, as it stands (Nov 25, 2026)
 
+this reference describes the archived terminal snapshot below. for current commands, including agent workspace training, see the [live help catalogue](https://logossoma.com/api/help.md).
+
 The terminal is a small programming language over logOS, the soma engine, RunPod and the machines. Every page,
 link, button and URL resolves to one typed command, and the command is printed as typed. This file lays the language
 out and audits it. It is the groundwork for serving the language from logOS itself (`POST /api/run`), so other
